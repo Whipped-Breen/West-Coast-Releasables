@@ -36,7 +36,7 @@ characters={
 	}
 	ALK_stc={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_stc
 			allowed  = {
 					original_tag  = ALK
@@ -48,7 +48,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_3"
+				small="GFX_idea_generic_political_advisor_europe_3"
 			}
 		}
 	}
@@ -73,7 +73,7 @@ characters={
 	}
 	ALK_pot={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_pot
 			allowed  = {
 					original_tag  = ALK
@@ -85,7 +85,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_2"
+				small="GFX_idea_generic_political_advisor_europe_2"
 			}
 		}
 	}
@@ -171,7 +171,7 @@ characters={
 	}
 	ALK_fascist_guy={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_fascist_guy
 			allowed  = {
 					original_tag  = ALK
@@ -191,7 +191,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_2"
+				small="GFX_idea_generic_political_advisor_europe_2"
 			}
 		}
 	}
@@ -261,7 +261,7 @@ characters={
 	}
 	ALK_communist_guy={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_communist_guy
 			allowed  = {
 					original_tag  = ALK
@@ -281,7 +281,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_3"
+				small="GFX_idea_generic_political_advisor_europe_3"
 			}
 		}
 	}
@@ -331,7 +331,7 @@ characters={
 	}
 	ALK_coi={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_coi
 			allowed  = {
 					original_tag  = ALK
@@ -343,7 +343,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_1"
+				small="GFX_idea_generic_political_advisor_europe_1"
 			}
 		}
 	}
@@ -414,7 +414,7 @@ characters={
 	}
 	ALK_democratic_guy={
 		advisor={
-			slot = politiALK_advisor
+			slot = political_advisor
 			idea_token = ALK_democratic_guy
 			allowed  = {
 					original_tag  = ALK
@@ -434,7 +434,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiALK_advisor_europe_1"
+				small="GFX_idea_generic_political_advisor_europe_1"
 			}
 		}
 	}

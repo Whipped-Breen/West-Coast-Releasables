@@ -50,7 +50,7 @@ characters={
 	}
 	DES_stc={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_stc
 			allowed  = {
 					original_tag  = DES
@@ -62,7 +62,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_3"
+				small="GFX_idea_generic_political_advisor_europe_3"
 			}
 		}
 	}
@@ -87,7 +87,7 @@ characters={
 	}
 	DES_pot={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_pot
 			allowed  = {
 					original_tag  = DES
@@ -99,7 +99,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_2"
+				small="GFX_idea_generic_political_advisor_europe_2"
 			}
 		}
 	}
@@ -185,7 +185,7 @@ characters={
 	}
 	DES_fascist_guy={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_fascist_guy
 			allowed  = {
 					original_tag  = DES
@@ -205,7 +205,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_2"
+				small="GFX_idea_generic_political_advisor_europe_2"
 			}
 		}
 	}
@@ -275,7 +275,7 @@ characters={
 	}
 	DES_communist_guy={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_communist_guy
 			allowed  = {
 					original_tag  = DES
@@ -295,7 +295,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_3"
+				small="GFX_idea_generic_political_advisor_europe_3"
 			}
 		}
 	}
@@ -345,7 +345,7 @@ characters={
 	}
 	DES_coi={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_coi
 			allowed  = {
 					original_tag  = DES
@@ -357,7 +357,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_1"
+				small="GFX_idea_generic_political_advisor_europe_1"
 			}
 		}
 	}
@@ -428,7 +428,7 @@ characters={
 	}
 	DES_democratic_guy={
 		advisor={
-			slot = politiDES_advisor
+			slot = political_advisor
 			idea_token = DES_democratic_guy
 			allowed  = {
 					original_tag  = DES
@@ -448,7 +448,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiDES_advisor_europe_1"
+				small="GFX_idea_generic_political_advisor_europe_1"
 			}
 		}
 	}

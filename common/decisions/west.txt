@@ -12,8 +12,8 @@ political_actions = {
 		visible = {
 			
 		}
-		cost = 25
-		days_remove = 90
+	#	cost = 25
+		days_remove = 1
 		fire_only_once = yes
 		ai_will_do = {
 			factor = 200
@@ -25,6 +25,7 @@ political_actions = {
 			every_state = {
 				limit = {
 					is_core_of = ALK
+					NOT = { is_core_of = CAN }
 				}
 				add_core_of = CAN
 			}
@@ -97,9 +98,17 @@ form_west_coast_category = {
 		icon = generic_form_nation
 
 		available = {
-			controls_state = 378
-			controls_state = 385
-			controls_state = 386
+			all_state = { 
+				OR = {
+					NOT = {
+						is_core_of = CAL
+						is_core_of = CSC
+					}
+					is_controlled_by = ROOT
+					state = 739
+					state = 387
+				}
+			}
 		}
 
 		visible = {
@@ -109,10 +118,21 @@ form_west_coast_category = {
 
 		complete_effect = {
 			set_cosmetic_tag = WEC_UNIFIED
+		#	if = {
+		#		limit = { original_tag = CAL }
+		#		set_cosmetic_tag = CSC
+		#	}
 			set_global_flag = form_west_coast_flag
-			add_state_core = 378
-			add_state_core = 385
-			add_state_core = 386
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = CAL
+						is_core_of = CSC
+					}
+					NOT = { state = 387 }
+				}
+				add_core_of = ROOT
+			}
 		}
 
 		ai_will_do = {

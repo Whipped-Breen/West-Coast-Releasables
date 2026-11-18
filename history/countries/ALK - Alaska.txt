@@ -59,6 +59,7 @@ recruit_character = ALK_democratic_guy
 	set_province_name = { id = 13203 name = "Juneau" }
 }
 650 = { add_core_of = ALK }
+864 = { add_core_of = ALK }
 
 1939.1.1 = {
 	#generic focuses

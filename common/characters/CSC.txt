@@ -36,7 +36,7 @@ characters={
 	}
 	CSC_stc={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_stc
 			allowed  = {
 					original_tag  = CSC
@@ -48,7 +48,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_3"
+				small="GFX_idea_generic_political_europe_3"
 			}
 		}
 	}
@@ -73,7 +73,7 @@ characters={
 	}
 	CSC_pot={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_pot
 			allowed  = {
 					original_tag  = CSC
@@ -85,7 +85,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_2"
+				small="GFX_idea_generic_political_europe_2"
 			}
 		}
 	}
@@ -171,7 +171,7 @@ characters={
 	}
 	CSC_fascist_guy={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_fascist_guy
 			allowed  = {
 					original_tag  = CSC
@@ -191,7 +191,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_2"
+				small="GFX_idea_generic_political_europe_2"
 			}
 		}
 	}
@@ -261,7 +261,7 @@ characters={
 	}
 	CSC_communist_guy={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_communist_guy
 			allowed  = {
 					original_tag  = CSC
@@ -281,7 +281,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_3"
+				small="GFX_idea_generic_political_europe_3"
 			}
 		}
 	}
@@ -331,7 +331,7 @@ characters={
 	}
 	CSC_coi={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_coi
 			allowed  = {
 					original_tag  = CSC
@@ -343,7 +343,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_1"
+				small="GFX_idea_generic_political_europe_1"
 			}
 		}
 	}
@@ -414,7 +414,7 @@ characters={
 	}
 	CSC_democratic_guy={
 		advisor={
-			slot = politiCSC_advisor
+			slot = political_advisor
 			idea_token = CSC_democratic_guy
 			allowed  = {
 					original_tag  = CSC
@@ -434,7 +434,7 @@ characters={
 # TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
 		portraits={
 			army={
-				small="GFX_idea_generic_politiCSC_advisor_europe_1"
+				small="GFX_idea_generic_political_europe_1"
 			}
 		}
 	}

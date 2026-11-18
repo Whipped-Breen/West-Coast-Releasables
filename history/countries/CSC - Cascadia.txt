@@ -59,6 +59,7 @@ recruit_character = CSC_democratic_guy
 386 = { add_core_of = CSC }
 385 = { add_core_of = CSC }
 387 = { add_core_of = CSC }
+471 = { add_core_of = CSC }
 
 1939.1.1 = {
 	#generic focuses
